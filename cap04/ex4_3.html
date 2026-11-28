@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 4.3</title>
+</head>
+<body>
+    <script>
+        const bairro = prompt("Bairro de Entraga: ");
+        let taxEntrega;
+
+        switch(bairro){
+            case "Centro":
+                taxEntrega = 5.00;
+                break;
+
+            case "Fragata":
+            case "Três Vendas":
+                taxEntrega = 7.00;
+                break;
+            
+            case "Laranjal":
+                taxEntrega = 10.0;
+                break;
+
+            default:
+                taxEntrega = 8.00;
+        };
+
+        alert(`Taxa ${taxEntrega.toFixed(2)}`)
+    </script>
+</body>
+</html>
