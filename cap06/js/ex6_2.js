@@ -27,7 +27,7 @@ frm.addEventListener("submit", (e) => {
             resp3.innerText = `Ops...Esse número ja foi utilizado. Tente novamente.`
         } else{
 
-            listaNumerosErros.push(numeroSorteado)
+            listaNumerosErros.push(`${numeroSorteado} `)
             chances = chances - 1;
             erros = listaNumerosErros.length
 
@@ -37,6 +37,7 @@ frm.addEventListener("submit", (e) => {
 
             if(chances == 0){
                 console.log('OPAS')
+                resp1.innerText = erros + ` (${listaNumerosErros})`
                 resp3.innerText = `Game Over! Você perdeu suas chances. O número sorteado era ${numeroEscolhido}`;
                 return;
             }

@@ -16,6 +16,7 @@ frm.addEventListener("submit", (e) => {
 
     
 
+
     resp1.innerText = pacienteAtendimento;
     resp2.innerText = lista;
 
